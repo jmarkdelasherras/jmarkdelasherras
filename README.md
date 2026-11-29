@@ -1,57 +1,51 @@
 <div align="center">
 
-# 👋 Hey, I’m Mark
+# Hey, I'm John Mark
 
-### I turn ideas into products—and keep the cloud behind them running.
+### I turn ideas into products, and keep the cloud behind them running.
 
-**Full-stack developer · AWS cloud & infrastructure · CI/CD automation**
+`Software Engineer` · `Fullstack Developer` · `DevOps`
 
-[![GitHub](https://img.shields.io/badge/GitHub-jmarkdelasherras-181717?style=for-the-badge&logo=github)](https://github.com/jmarkdelasherras)
-[![AWS Certified Developer – Associate](https://img.shields.io/badge/AWS-Certified%20Developer%20–%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](#-aws-certification)
+[![Portfolio](https://img.shields.io/badge/Portfolio-visit_site-34D399?style=for-the-badge&labelColor=0A0A0A)](https://jmarkdelasherras.github.io/jmarkdelasherras/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A0A0A?style=for-the-badge&labelColor=0A0A0A&color=262626)](https://www.linkedin.com/in/jmdelasherras/)
+[![AWS Certified Developer – Associate](https://img.shields.io/badge/AWS-Developer_Associate-0A0A0A?style=for-the-badge&labelColor=0A0A0A&color=34D399)](https://www.credly.com/badges/1a6ba404-c47e-4437-b3f1-abac7348256c/linked_in_profile)
 
 </div>
 
 ---
 
-## 🚀 What I do
+## `> whoami`
 
-I build across the stack: creating modern web experiences with **Next.js**, developing backends with **Python**, and working with **AWS infrastructure** from provisioning to ongoing maintenance. I also automate delivery with **GitHub-based CI/CD**, helping changes move from code to deployment reliably.
+Software Engineer based in the Philippines. I build across the stack: modern web experiences with **Next.js**, backends with **Python**, and **AWS** infrastructure from provisioning to ongoing maintenance. I automate delivery with **GitHub-based CI/CD** so changes move from code to deployment reliably.
 
-- 🖥️ **Frontend:** Next.js
-- 🐍 **Backend:** Python
-- ☁️ **Cloud & infrastructure:** AWS, including infrastructure as code with **CloudFormation**
-- 🔁 **Automation:** GitHub CI/CD workflows
-- 🛠️ **Cloud operations:** Maintaining AWS resources and working with AWS tools across my projects
+```text
+ship fast   →   automate the repeatable   →   keep it running
+```
 
-## 🧰 My toolkit
+## `> stack`
 
-<p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Amazon AWS" />
-  <img src="https://img.shields.io/badge/AWS_CloudFormation-FF4F8B?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS CloudFormation" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-</p>
+| Area | Tools |
+| :-- | :-- |
+| **Frontend** | HTML · CSS · TypeScript · shadcn/ui |
+| **Framework** | Next.js · Laravel · CodeIgniter · React Native · Flutter |
+| **Backend** | Python · Node.js · PHP · APIs |
+| **Cloud** | AWS · Azure · Google Cloud |
+| **DevOps** | GitHub Actions · CI/CD · CloudFormation · Terraform |
 
-## 🌟 Featured project
+## `> credentials`
 
-### [QR Scanner](https://github.com/jmarkdelasherras/qr-scanner)
-A lightweight browser-based QR scanner. Open the page, allow camera access, and scan a code right in your browser.
+- **AWS Certified Developer – Associate**: issued Mar 2026. [Verify on Credly](https://www.credly.com/badges/1a6ba404-c47e-4437-b3f1-abac7348256c/linked_in_profile)
+- **IT Passport (IP), PhilNITS / ITPEC**: passed April 2023, examinee code `IP07‐0027`. [Official passers list](https://www.itpec.org/statsandresults/all-passers-information/Philippines/2023S_IP_rev.pdf)
+- **BS Computer Science**: Naga College Foundation, 2018–2022
 
-## 🏅 AWS certification
+## `> connect`
 
-**AWS Certified Developer – Associate**
-
-*Certification details and credential link coming soon.*
-
-## 🤝 Let’s connect
-
-I’m interested in building useful things, improving cloud workflows, and learning from other developers. Have a project or idea in mind? [Get in touch](https://github.com/jmarkdelasherras).
+Have a project or idea in mind, or want to talk cloud workflows? Say hi on [LinkedIn](https://www.linkedin.com/in/jmdelasherras/) or [visit the portfolio](https://jmarkdelasherras.github.io/jmarkdelasherras/).
 
 ---
 
 <div align="center">
 
-*Build thoughtfully. Automate the repeatable. Keep learning.* ✨
+*Build thoughtfully. Automate the repeatable. Keep learning.*
 
 </div>
