@@ -6,7 +6,7 @@ export const profile = {
   about:
     "I build across the stack: modern web experiences with Next.js, backends with Python, and AWS infrastructure from provisioning to ongoing maintenance. I automate delivery with GitHub-based CI/CD so changes move from code to deployment reliably.",
   location: "Philippines",
-  siteUrl: "https://jmarkdelasherras.github.io/jmarkdelasherras",
+  siteUrl: "https://jmarkdherras.com",
   links: {
     github: "https://github.com/jmarkdelasherras",
     linkedin: "https://www.linkedin.com/in/jmdelasherras/",

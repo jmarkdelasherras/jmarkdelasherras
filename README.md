@@ -6,7 +6,7 @@
 
 `Software Engineer` · `Fullstack Developer` · `DevOps`
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-visit_site-34D399?style=for-the-badge&labelColor=0A0A0A)](https://jmarkdelasherras.github.io/jmarkdelasherras/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-visit_site-34D399?style=for-the-badge&labelColor=0A0A0A)](https://jmarkdherras.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A0A0A?style=for-the-badge&labelColor=0A0A0A&color=262626)](https://www.linkedin.com/in/jmdelasherras/)
 [![AWS Certified Developer – Associate](https://img.shields.io/badge/AWS-Developer_Associate-0A0A0A?style=for-the-badge&labelColor=0A0A0A&color=34D399)](https://www.credly.com/badges/1a6ba404-c47e-4437-b3f1-abac7348256c/linked_in_profile)
 
@@ -40,7 +40,7 @@ ship fast   →   automate the repeatable   →   keep it running
 
 ## `> connect`
 
-Have a project or idea in mind, or want to talk cloud workflows? Say hi on [LinkedIn](https://www.linkedin.com/in/jmdelasherras/) or [visit the portfolio](https://jmarkdelasherras.github.io/jmarkdelasherras/).
+Have a project or idea in mind, or want to talk cloud workflows? Say hi on [LinkedIn](https://www.linkedin.com/in/jmdelasherras/) or [visit the portfolio](https://jmarkdherras.com/).
 
 ---
 
